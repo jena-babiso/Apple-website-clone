@@ -1,0 +1,86 @@
+.youTubeVideosWrapper {
+  padding: 40px 0;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+.title h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 30px;display: block;
+}
+
+.allVideosWrapper .container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.col-sm12,
+.col-md6,
+.col-lg4 {
+  box-sizing: border-box;
+  padding: 10px;
+  flex: 1 1 100%; /* default: full width */
+}
+
+/* Medium screens: 2 columns */
+@media (min-width: 768px) {
+  .col-md6 {
+    flex: 1 1 calc(50% - 20px);
+  }
+}
+
+/* Large screens: 3 columns */
+@media (min-width: 992px) {
+  .col-lg4 {
+    flex: 1 1 calc(33.33% - 20px);
+  }
+}
+
+.singleVideoWrapper {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.singleVideoWrapper:hover {
+  transform: translateY(-5px);
+}
+
+.videoThambnel img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.videoInfoWrapper {
+  padding: 15px;
+}
+
+.videoTitle a {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+  text-decoration: none;
+}
+
+.videoTitle a:hover {
+  color: #ff0000;
+}
+
+.videoDesc {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
